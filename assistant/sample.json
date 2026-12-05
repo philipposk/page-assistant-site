@@ -1,0 +1,37 @@
+{
+  "repos": [
+    {
+      "id": "harbour-demo",
+      "commit": "f9efe89324e93b57f73d81f356f5b10fe05c7678",
+      "indexed": 3,
+      "omitted": 0
+    }
+  ],
+  "sources": [
+    {
+      "repo": "harbour-demo",
+      "path": "guides/export.md",
+      "commit": "f9efe89324e93b57f73d81f356f5b10fe05c7678",
+      "line": 1,
+      "endLine": 3,
+      "excerpt": "# Export the calendar\nManagers can download the weekly booking calendar from Reports.\nTeam members without export permission can still view their own appointments."
+    },
+    {
+      "repo": "harbour-demo",
+      "path": "guides/reschedule.md",
+      "commit": "f9efe89324e93b57f73d81f356f5b10fe05c7678",
+      "line": 1,
+      "endLine": 2,
+      "excerpt": "# Reschedule a booking\nChoose one appointment in the calendar, then pick Reschedule."
+    },
+    {
+      "repo": "harbour-demo",
+      "path": "guides/search.md",
+      "commit": "f9efe89324e93b57f73d81f356f5b10fe05c7678",
+      "line": 1,
+      "endLine": 2,
+      "excerpt": "# Find a booking\nOpen Bookings and search by booking name or date."
+    }
+  ],
+  "message": "Matching excerpts from the selected repository snapshots."
+}
